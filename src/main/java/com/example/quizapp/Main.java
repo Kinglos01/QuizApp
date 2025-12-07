@@ -1,13 +1,12 @@
 package com.example.quizapp;
 //connection url mongodb+srv://Kinglos:Killjoy2480@quizcluster.4belbc4.mongodb.net/?appName=QuizCluster
+import com.example.quizapp.services.SceneManager;
 import javafx.application.Application;
-import javafx.fxml.FXMLLoader;
-import javafx.scene.Scene;
 import javafx.stage.Stage;
 
 import java.io.IOException;
 
-public class HelloApplication extends Application {
+public class Main extends Application {
     @Override
     public void start(Stage primaryStage) throws IOException {
         SceneManager.setStage(primaryStage);

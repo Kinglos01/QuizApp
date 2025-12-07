@@ -10,9 +10,9 @@
    <children>
       <Label layoutX="36.0" layoutY="42.0" text="Welcome Back the Top 5 LeaderBoard is Below." />
       <Label layoutX="36.0" layoutY="374.0" text="Your average score:" />
-      <Label fx:id="ProfileAverageScoreLabel" layoutX="209.0" layoutY="374.0" text="Average Score" />
+      <Label fx:id="ProfileAverageScoreLabel" layoutX="323.0" layoutY="374.0" text="Average Score" />
       <Label layoutX="36.0" layoutY="460.0" text="Your Amount of Attmepts:" />
-      <Label fx:id="ProfileAttemptCountLabel" layoutX="247.0" layoutY="460.0" text="Attempt Count" />
+      <Label fx:id="ProfileAttemptCountLabel" layoutX="322.0" layoutY="460.0" text="Attempt Count" />
       <Button fx:id="ProfileBackBut" layoutX="16.0" layoutY="547.0" mnemonicParsing="false" onAction="#ProfileBackButPressed" text="Back" />
       <TableView fx:id="LeaderBoard" layoutX="57.0" layoutY="90.0" prefHeight="200.0" prefWidth="662.0">
         <columns>

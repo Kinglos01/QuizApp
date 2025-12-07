@@ -11,7 +11,7 @@
 .label {
     -fx-font-family: "monospace";
     -fx-text-fill: #13c0c6;
-    -fx-font: 18px;
+    -fx-font-size: 18px;
     -fx-wrap-text: true;
     -fx-font-weight: bold;
 }

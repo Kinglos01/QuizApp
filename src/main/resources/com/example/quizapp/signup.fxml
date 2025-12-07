@@ -7,13 +7,13 @@
 
 <AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.quizapp.controllers.SignUpController">
    <children>
-      <Label layoutX="36.0" layoutY="42.0" prefHeight="17.0" prefWidth="349.0" text="Welcome to Quizer, sign up below." />
+      <Label layoutX="15.0" layoutY="34.0" prefHeight="36.0" prefWidth="466.0" text="Welcome to Quizer, sign up below." />
       <Label layoutX="15.0" layoutY="113.0" text="Username:" />
       <Label layoutX="15.0" layoutY="204.0" text="Password:" />
-      <Label layoutX="15.0" layoutY="295.0" text="Confirm Password:" />
-      <TextField fx:id="SignUpUsernameText" layoutX="156.0" layoutY="109.0" prefHeight="25.0" prefWidth="396.0" />
-      <TextField fx:id="SignUpPasswordText" layoutX="156.0" layoutY="200.0" prefHeight="25.0" prefWidth="396.0" />
-      <TextField fx:id="SignUpCPasswordText" layoutX="156.0" layoutY="291.0" prefHeight="25.0" prefWidth="396.0" />
+      <Label layoutX="7.0" layoutY="291.0" maxWidth="190.0" prefHeight="25.0" prefWidth="190.0" text="Confirm Password:" wrapText="true" />
+      <TextField fx:id="SignUpUsernameText" layoutX="176.0" layoutY="109.0" prefHeight="25.0" prefWidth="402.0" />
+      <TextField fx:id="SignUpPasswordText" layoutX="176.0" layoutY="200.0" prefHeight="25.0" prefWidth="402.0" />
+      <TextField fx:id="SignUpCPasswordText" layoutX="220.0" layoutY="291.0" prefHeight="25.0" prefWidth="358.0" />
       <Button fx:id="SignUpBut" layoutX="15.0" layoutY="347.0" mnemonicParsing="false" onAction="#SignUpPressed" text="Sign Up" />
       <Button fx:id="SignUpBackBut" layoutX="531.0" layoutY="347.0" mnemonicParsing="false" onAction="#SignUpBackButPressed" text="Back" />
       <Label fx:id="SignUpAlertLabel" layoutX="156.0" layoutY="351.0" text="Passwords Don't Match!" visible="false" />
