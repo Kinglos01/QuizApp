@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.quizapp.controllers.ResultsController">
+   <children>
+      <Label layoutX="27.0" layoutY="47.0" prefHeight="17.0" prefWidth="281.0" text="Congrats You Finished!!!" />
+      <Label layoutX="27.0" layoutY="104.0" prefHeight="52.0" prefWidth="129.0" text="Your Score:" />
+      <Label fx:id="ResultsScoreLabel" layoutX="172.0" layoutY="104.0" prefHeight="52.0" prefWidth="129.0" text="Score" />
+      <Label layoutX="27.0" layoutY="169.0" prefHeight="52.0" prefWidth="129.0" text="Your Time:" />
+      <Label fx:id="ResultsTimeLabel" layoutX="172.0" layoutY="169.0" prefHeight="52.0" prefWidth="129.0" text="Time" />
+      <Button fx:id="ResultsMenuBut" layoutX="42.0" layoutY="308.0" mnemonicParsing="false" onAction="#ResultsMenuButPressed" text="Return to Menu" />
+   </children>
+</AnchorPane>

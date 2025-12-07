@@ -1,0 +1,41 @@
+
+.root {
+    -fx-background-image: url("../images/QuizBackground.png");
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+    -fx-font-size: 14px;
+}
+
+
+.label {
+    -fx-font-family: "monospace";
+    -fx-text-fill: #13c0c6;
+    -fx-font: 18px;
+    -fx-wrap-text: true;
+    -fx-font-weight: bold;
+}
+
+
+.button {
+    -fx-background-color: #13c0c6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8px 15px;
+    -fx-background-radius: 5px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: rgba(0, 0, 0, 0.52);
+}
+
+    .quiz .button:focused {
+        -fx-background-color: #0059ff;
+    }
+
+
+#QuizFeedbackLabel {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}

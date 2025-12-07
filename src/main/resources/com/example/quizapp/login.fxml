@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.quizapp.controllers.LoginController">
+   <children>
+      <Label layoutX="36.0" layoutY="42.0" text="Welcome to Quizer Please Login." />
+      <TextField fx:id="LoginUsernameText" layoutX="113.0" layoutY="109.0" prefHeight="25.0" prefWidth="451.0" />
+      <Label layoutX="36.0" layoutY="113.0" text="Username:" />
+      <Label layoutX="36.0" layoutY="204.0" text="Password:" />
+      <Label layoutX="30.0" layoutY="354.0" text="Don't have an account?" />
+      <Button fx:id="LoginSignUpBut" layoutX="238.0" layoutY="350.0" mnemonicParsing="false" onAction="#LoginSignUpButPressed" prefHeight="25.0" prefWidth="124.0" text="Sign Up Here" />
+      <Button fx:id="LoginSignInBut" layoutX="238.0" layoutY="272.0" mnemonicParsing="false" onAction="#LoginSignInButPressed" prefHeight="25.0" prefWidth="124.0" text="Sign In" />
+      <Label fx:id="LoginAlertLabel" layoutX="238.0" layoutY="159.0" text="Login Failed." visible="false" />
+      <PasswordField fx:id="LoginPasswordText" layoutX="113.0" layoutY="200.0" prefHeight="25.0" prefWidth="451.0" />
+   </children>
+</AnchorPane>
